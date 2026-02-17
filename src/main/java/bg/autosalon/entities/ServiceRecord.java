@@ -2,6 +2,7 @@ package bg.autosalon.entities;
 
 import jakarta.persistence.*;
 import bg.autosalon.enums.ServiceType;
+
 import java.time.LocalDate;
 
 @Entity
@@ -22,7 +23,11 @@ public class ServiceRecord {
 
     private String description;
 
-    public ServiceRecord() {}
+
+    private double price;
+
+    public ServiceRecord() {
+    }
 
     public Long getId() {
         return id;
@@ -62,5 +67,13 @@ public class ServiceRecord {
 
     public void setDescription(String description) {
         this.description = description;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
     }
 }
